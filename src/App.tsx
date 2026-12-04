@@ -11,6 +11,7 @@ import Shop from "./pages/Shop.tsx";
 import Recipes from "./pages/Recipes.tsx";
 import About from "./pages/About.tsx";
 import Contact from "./pages/Contact.tsx";
+import PageMetadata from "@/components/PageMetadata";
 import NotFound from "./pages/NotFound.tsx";
 
 const queryClient = new QueryClient();
@@ -21,6 +22,7 @@ const App = () => (
       <Toaster />
       <Sonner />
       <BrowserRouter>
+        <PageMetadata />
         <Navbar />
         <Routes>
           <Route path="/" element={<Index />} />
